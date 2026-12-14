@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "W-01",
@@ -11,9 +11,12 @@
         "EV-0007",
         "EV-0023",
         "EV-0044",
-        "EV-0045"
+        "EV-0045",
+        "EV-0108",
+        "EV-0109",
+        "EV-0110"
       ],
-      "runs_seen": 2,
+      "runs_seen": 3,
       "status": "watching"
     },
     {
@@ -35,9 +38,10 @@
       "first_seen": "2026-11-13",
       "evidence_ids": [
         "EV-0012",
-        "EV-0024"
+        "EV-0024",
+        "EV-0076"
       ],
-      "runs_seen": 2,
+      "runs_seen": 3,
       "status": "watching"
     },
     {
@@ -50,9 +54,15 @@
         "EV-0037",
         "EV-0052",
         "EV-0064",
-        "EV-0065"
+        "EV-0065",
+        "EV-0075",
+        "EV-0081",
+        "EV-0091",
+        "EV-0092",
+        "EV-0093",
+        "EV-0105"
       ],
-      "runs_seen": 1,
+      "runs_seen": 2,
       "status": "watching"
     }
   ]

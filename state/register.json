@@ -1,6 +1,6 @@
 {
   "rubric_version": "2.0",
-  "updated": "2026-11-16",
+  "updated": "2026-12-14",
   "trends": [
     {
       "trend_id": "DM-01",
@@ -10,9 +10,9 @@
       "definition": "Shared, machine-readable business meaning (semantic layers, knowledge graphs, GraphRAG) becomes a prerequisite for trustworthy AI and agents, with open interchange standards emerging.",
       "importance": 5,
       "importance_prev": 5,
-      "momentum": "stable",
+      "momentum": "rising",
       "confidence": "high",
-      "rationale": "Gartner names semantics one of three forces shaping D&A and predicts universal semantic layers become critical infrastructure by 2030 (EV-0001, EV-0002). Open Semantic Interchange spec released and moved to the Apache Incubator as Apache Ossie (EV-0003, EV-0004). Signals S1, S2, S3. 2026-11-16: held at 5.  Gartner's 2027 strategic trends add AI context platforms, with a forecast that semantics-first AI-ready data lifts agent accuracy by up to 80% (EV-0024, secondary); the BIS lists semantic layers among data-readiness priorities (EV-0071); Apache Ossie remains pre-1.0 in incubation (EV-0027); major platforms ship semantic layers for agents (EV-0025, EV-0026, tier 3-4).  Counter: agentic dense retrieval closes most of the GraphRAG gap (EV-0033), and analysts warn of lock-in in proprietary semantic layers (EV-0026).  Signals S1, S3, S5.  Momentum stable: no tier 1-2 primary source moved the score. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "Gartner names semantics one of three forces shaping D&A and predicts universal semantic layers become critical infrastructure by 2030 (EV-0001, EV-0002). Open Semantic Interchange spec released and moved to the Apache Incubator as Apache Ossie (EV-0003, EV-0004). Signals S1, S2, S3. 2026-11-16: held at 5.  Gartner's 2027 strategic trends add AI context platforms, with a forecast that semantics-first AI-ready data lifts agent accuracy by up to 80% (EV-0024, secondary); the BIS lists semantic layers among data-readiness priorities (EV-0071); Apache Ossie remains pre-1.0 in incubation (EV-0027); major platforms ship semantic layers for agents (EV-0025, EV-0026, tier 3-4).  Counter: agentic dense retrieval closes most of the GraphRAG gap (EV-0033), and analysts warn of lock-in in proprietary semantic layers (EV-0026).  Signals S1, S3, S5.  Momentum stable: no tier 1-2 primary source moved the score. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 5; momentum rising (net support in two consecutive runs).  Forrester frames the context layer as the next step beyond semantic layers (Forrester, August 2026, EV-0094), Info-Tech reports context and ontology services from Microsoft and Databricks reaching GA in a crowded market (EV-0095), and AWS made a context graph service for agents generally available (EV-0096, EV-0097).  Apache Ossie entered incubation with 50+ members but has published nothing since August (EV-0130).  Caution: early adopters say data quality, not tooling, is the bottleneck (EV-0101).  Signals S1, S3.",
       "evidence_ids": [
         "EV-0001",
         "EV-0002",
@@ -23,14 +23,21 @@
         "EV-0026",
         "EV-0027",
         "EV-0032",
-        "EV-0071"
+        "EV-0071",
+        "EV-0094",
+        "EV-0095",
+        "EV-0096",
+        "EV-0097",
+        "EV-0101",
+        "EV-0126",
+        "EV-0130"
       ],
       "counter_evidence_ids": [
         "EV-0033"
       ],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-04",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-12-09",
       "merged_into": null,
       "history": [
         {
@@ -42,6 +49,11 @@
           "run_id": "2026-11-16",
           "importance": 5,
           "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 5,
+          "momentum": "rising"
         }
       ],
       "industry_relevance": {
@@ -69,21 +81,25 @@
       "definition": "Data and analytics platforms consolidate on open storage formats, chiefly Apache Iceberg, with differentiation moving to catalogues, table maintenance and access control for agents.",
       "importance": 3,
       "importance_prev": 3,
-      "momentum": "stable",
-      "confidence": "medium",
-      "rationale": "Gartner lists platform convergence as a driving force (EV-0001). Iceberg adoption treated as settled by practitioners (EV-0005), but survey data suggests warehouses remain the primary paradigm for most teams (EV-0006). Mostly tier 4 evidence beyond Gartner. 2026-11-16: held at 3.  New support is tier 3-4 only: Iceberg catalogue federation across rival catalogues (EV-0025) and write access to Iceberg through external catalogues (EV-0026).  No tier 1-2 evidence in the window. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "momentum": "rising",
+      "confidence": "high",
+      "rationale": "Gartner lists platform convergence as a driving force (EV-0001). Iceberg adoption treated as settled by practitioners (EV-0005), but survey data suggests warehouses remain the primary paradigm for most teams (EV-0006). Mostly tier 4 evidence beyond Gartner. 2026-11-16: held at 3.  New support is tier 3-4 only: Iceberg catalogue federation across rival catalogues (EV-0025) and write access to Iceberg through external catalogues (EV-0026).  No tier 1-2 evidence in the window. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 3; momentum rising (net support in two consecutive runs); confidence raised to high (Gartner EV-0001 and Info-Tech EV-0095 are independent primary tier 1 sources).  Cross-vendor catalogue interoperability is shipping: BigQuery reads Databricks-managed Iceberg tables via Unity's REST catalogue (EV-0099), and the Iceberg V4 proposal targets sub-second commits (EV-0098).  No new quantified adoption data, so no case for 4.  Signals S3.",
       "evidence_ids": [
         "EV-0001",
         "EV-0004",
         "EV-0005",
         "EV-0006",
         "EV-0025",
-        "EV-0026"
+        "EV-0026",
+        "EV-0095",
+        "EV-0097",
+        "EV-0098",
+        "EV-0099"
       ],
       "counter_evidence_ids": [],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-04",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-12-09",
       "merged_into": null,
       "history": [
         {
@@ -95,6 +111,11 @@
           "run_id": "2026-11-16",
           "importance": 3,
           "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 3,
+          "momentum": "rising"
         }
       ],
       "industry_relevance": {
@@ -123,16 +144,19 @@
       "importance": 3,
       "importance_prev": 3,
       "momentum": "stable",
-      "confidence": "medium",
-      "rationale": "Gartner forecasts data streaming for agentic AI to rise from under 15% in 2025 to over 60% by 2028 (EV-0001). Single primary source so far. Re-baselined from 4 to 3 under rubric 2.0: a single primary source does not meet the threshold for 4. 2026-11-16: held at 3.  Only vendor evidence this run, a real-time context engine for agents (EV-0028, tier 4), which cannot move a score. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "confidence": "high",
+      "rationale": "Gartner forecasts data streaming for agentic AI to rise from under 15% in 2025 to over 60% by 2028 (EV-0001). Single primary source so far. Re-baselined from 4 to 3 under rubric 2.0: a single primary source does not meet the threshold for 4. 2026-11-16: held at 3.  Only vendor evidence this run, a real-time context engine for agents (EV-0028, tier 4), which cannot move a score. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 3; momentum stable (last run's only support was tier 4).  Zero-ETL replication from operational databases into Iceberg and database mirroring appeared at re:Invent and Ignite, mostly in preview (EV-0095, EV-0096), and Iceberg V4 targets streaming-speed commits (EV-0098).  Confidence raised to high under the rubric: Gartner (EV-0001) and Info-Tech (EV-0095) are independent primary tier 1 sources.  Still forecast-led with no adoption data.",
       "evidence_ids": [
         "EV-0001",
-        "EV-0028"
+        "EV-0028",
+        "EV-0095",
+        "EV-0096",
+        "EV-0098"
       ],
       "counter_evidence_ids": [],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-08-18",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-12-09",
       "merged_into": null,
       "history": [
         {
@@ -143,6 +167,11 @@
         },
         {
           "run_id": "2026-11-16",
+          "importance": 3,
+          "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
           "importance": 3,
           "momentum": "stable"
         }
@@ -174,15 +203,17 @@
       "importance_prev": 3,
       "momentum": "stable",
       "confidence": "medium",
-      "rationale": "Gartner trend and prediction on agentic data management and automated data contracts (EV-0001, EV-0002). Forecast-led, little deployment evidence yet. 2026-11-16: held at 3.  No new supporting evidence this run; the blind scan found governance culture, not tooling, framed as the binding constraint (EV-0031, tagged to AI-03).  One run without support is not yet a fading signal. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "Gartner trend and prediction on agentic data management and automated data contracts (EV-0001, EV-0002). Forecast-led, little deployment evidence yet. 2026-11-16: held at 3.  No new supporting evidence this run; the blind scan found governance culture, not tooling, framed as the binding constraint (EV-0031, tagged to AI-03).  One run without support is not yet a fading signal. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 3; momentum stable.  Support returned after a run without: data contracts and data-product adoption are rising as AI exposes weak data foundations (TechTarget, August 2026, EV-0100), and AWS plans policies that travel with data so agents inherit them (EV-0097, tier 4).  No tier 1-2 evidence of agents managing the data estate in production.",
       "evidence_ids": [
         "EV-0001",
-        "EV-0002"
+        "EV-0002",
+        "EV-0097",
+        "EV-0100"
       ],
       "counter_evidence_ids": [],
       "first_seen": "2026-11-13",
       "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-06-16",
+      "last_evidence_date": "2026-12-03",
       "merged_into": null,
       "history": [
         {
@@ -192,6 +223,11 @@
         },
         {
           "run_id": "2026-11-16",
+          "importance": 3,
+          "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
           "importance": 3,
           "momentum": "stable"
         }
@@ -221,20 +257,23 @@
       "definition": "Frontier model capability continues to improve across reasoning, science, maths and computer use, with the US-China gap narrowing.",
       "importance": 4,
       "importance_prev": 4,
-      "momentum": "stable",
-      "confidence": "medium",
-      "rationale": "Stanford AI Index 2026 as reported: human-level or better on PhD science and competition maths, OSWorld success from about 12% to about 66%, US-China gap 2.7 points (EV-0007, EV-0008). Confidence held at medium because figures come from secondary reporting. 2026-11-16: held at 4.  METR estimates frontier progress on well-specified tasks at about 1.9x the 2024-25 rate, mostly from AI used in AI research, though the estimate falls to about 1.4x on non-lab data (EV-0034).  Releases arrive weeks apart (EV-0036) and a lab restricted a cyber-capable model to defenders (EV-0037).  One new primary tier 1 source is not enough for 5.  Confidence stays medium: the AI Index figures remain secondary. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "momentum": "rising",
+      "confidence": "high",
+      "rationale": "Stanford AI Index 2026 as reported: human-level or better on PhD science and competition maths, OSWorld success from about 12% to about 66%, US-China gap 2.7 points (EV-0007, EV-0008). Confidence held at medium because figures come from secondary reporting. 2026-11-16: held at 4.  METR estimates frontier progress on well-specified tasks at about 1.9x the 2024-25 rate, mostly from AI used in AI research, though the estimate falls to about 1.4x on non-lab data (EV-0034).  Releases arrive weeks apart (EV-0036) and a lab restricted a cyber-capable model to defenders (EV-0037).  One new primary tier 1 source is not enough for 5.  Confidence stays medium: the AI Index figures remain secondary. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 4; momentum rising (net support in two consecutive runs); confidence raised to high now that METR (EV-0034, EV-0072) and Epoch AI (EV-0073) are independent primary tier 1 sources.  METR finds frontier capability still compounding with no clear acceleration or slowdown (METR, November 2026, EV-0072).  Epoch finds no frontier model meets its employee standard on open-ended research work, though contractor quality on well-defined analysis (Epoch AI, November 2026, EV-0073).  A generative-AI-discovered drug entered Phase III (EV-0123).  Not 5: the tier 1 evidence is mixed on real-world capability.",
       "evidence_ids": [
         "EV-0007",
         "EV-0008",
         "EV-0034",
         "EV-0036",
-        "EV-0037"
+        "EV-0037",
+        "EV-0072",
+        "EV-0073",
+        "EV-0123"
       ],
       "counter_evidence_ids": [],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-09",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-11-20",
       "merged_into": null,
       "history": [
         {
@@ -246,6 +285,11 @@
           "run_id": "2026-11-16",
           "importance": 4,
           "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 4,
+          "momentum": "rising"
         }
       ],
       "industry_relevance": {
@@ -273,21 +317,28 @@
       "definition": "Cost per unit of capability falls by an order of magnitude or more each year, but agentic workloads consume far more compute, so total spend and cost constraints increase.",
       "importance": 4,
       "importance_prev": 4,
-      "momentum": "stable",
+      "momentum": "rising",
       "confidence": "high",
-      "rationale": "Epoch AI and an arXiv study document steep price declines at fixed capability alongside rising frontier running costs (EV-0010, EV-0011). McKinsey finds about 20% of organisations constrained by AI operating costs (EV-0012). Signals S1, S2. 2026-11-16: held at 4.  New frontier models launched with 20-50% list-price cuts (EV-0036), while compute commitments keep rising (EV-0037); grid connection is a binding constraint on AI compute (EV-0062).  All tier 3, so no score movement. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "Epoch AI and an arXiv study document steep price declines at fixed capability alongside rising frontier running costs (EV-0010, EV-0011). McKinsey finds about 20% of organisations constrained by AI operating costs (EV-0012). Signals S1, S2. 2026-11-16: held at 4.  New frontier models launched with 20-50% list-price cuts (EV-0036), while compute commitments keep rising (EV-0037); grid connection is a binding constraint on AI compute (EV-0062).  All tier 3, so no score movement. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 4; momentum rising (net support in two consecutive runs).  IDC expects the share of firms seeing agent bills rise without a price change to grow to 55% by 2027 (IDC, October 2026, EV-0079).  McKinsey's cost-constraint figure is confirmed (EV-0076, secondary).  Token prices paid by US firms fell about 41% in six months (EV-0107, secondary).  Physical build-out continues: record AI-driven semiconductor equipment spend (SEMI, December 2026, EV-0111) and about $4tn of data-centre investment by 2030 (IEA via Bloomberg, EV-0112, secondary).  Signals S2, S4.",
       "evidence_ids": [
         "EV-0010",
         "EV-0011",
         "EV-0012",
         "EV-0036",
         "EV-0037",
-        "EV-0062"
+        "EV-0062",
+        "EV-0075",
+        "EV-0076",
+        "EV-0079",
+        "EV-0092",
+        "EV-0107",
+        "EV-0111",
+        "EV-0112"
       ],
       "counter_evidence_ids": [],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-09",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-12-09",
       "merged_into": null,
       "history": [
         {
@@ -299,12 +350,17 @@
           "run_id": "2026-11-16",
           "importance": 4,
           "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 4,
+          "momentum": "rising"
         }
       ],
       "industry_relevance": {
         "financial_services": 3,
         "healthcare_life_sciences": 3,
-        "manufacturing": 3,
+        "manufacturing": 4,
         "energy_utilities": 4,
         "defence_aerospace": 3,
         "government_public_sector": 3,
@@ -314,7 +370,8 @@
       },
       "industry_notes": {
         "energy_utilities": "Data-centre demand for AI compute is reshaping grid connection rules and investment for utilities.",
-        "travel_transportation": "Changes the economics of high-volume use cases such as offer personalisation and scenario simulation."
+        "travel_transportation": "Changes the economics of high-volume use cases such as offer personalisation and scenario simulation.",
+        "manufacturing": "AI compute demand is driving record semiconductor equipment spending, reshaping capacity and supply planning for chipmakers and electronics firms (EV-0111)."
       },
       "split_into": [],
       "origin": null
@@ -327,9 +384,9 @@
       "definition": "AI use is near-universal and individuals report productivity gains, but enterprise-level financial impact remains rare and flat.",
       "importance": 5,
       "importance_prev": 5,
-      "momentum": "stable",
+      "momentum": "rising",
       "confidence": "high",
-      "rationale": "McKinsey: 80% report personal productivity gains, 37% any EBIT impact (flat), about 6% high performers (EV-0012). Stanford coverage reports 14-26% productivity gains in some functions (EV-0007). Signals S1, S2. 2026-11-16: held at 5.  McKinsey figures confirmed via secondary coverage (EV-0038).  ECB finds over 90% of supervised banks using AI (EV-0064); BIS finds central-bank pilots hard to scale and expectations moderating (EV-0071); Gartner warns governance culture blocks AI governance (EV-0031).  Counter: BCG reports about half of firms generating meaningful value, under a changed definition (EV-0039).  Signals S2, S4, S5. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "McKinsey: 80% report personal productivity gains, 37% any EBIT impact (flat), about 6% high performers (EV-0012). Stanford coverage reports 14-26% productivity gains in some functions (EV-0007). Signals S1, S2. 2026-11-16: held at 5.  McKinsey figures confirmed via secondary coverage (EV-0038).  ECB finds over 90% of supervised banks using AI (EV-0064); BIS finds central-bank pilots hard to scale and expectations moderating (EV-0071); Gartner warns governance culture blocks AI governance (EV-0031).  Counter: BCG reports about half of firms generating meaningful value, under a changed definition (EV-0039).  Signals S2, S4, S5. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 5; momentum rising (net support in two consecutive runs).  Gartner finds 35% of organisations still pilot-locked, with inability to prove value the main barrier (Gartner via CXOToday, December 2026, EV-0077, secondary).  McKinsey's flat 37% EBIT figure is confirmed (EV-0076).  ECB reports 85% of supervised banks use generative AI (EV-0092).  In healthcare, ambient scribes save modest time (EV-0124) and US policy moves to pay for outcomes (EV-0117, EV-0118).  Signals S2, S4.",
       "evidence_ids": [
         "EV-0007",
         "EV-0012",
@@ -337,14 +394,22 @@
         "EV-0032",
         "EV-0038",
         "EV-0064",
-        "EV-0071"
+        "EV-0071",
+        "EV-0076",
+        "EV-0077",
+        "EV-0092",
+        "EV-0117",
+        "EV-0118",
+        "EV-0124",
+        "EV-0125",
+        "EV-0129"
       ],
       "counter_evidence_ids": [
         "EV-0039"
       ],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-09",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-12-09",
       "merged_into": null,
       "history": [
         {
@@ -356,11 +421,16 @@
           "run_id": "2026-11-16",
           "importance": 5,
           "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 5,
+          "momentum": "rising"
         }
       ],
       "industry_relevance": {
         "financial_services": 4,
-        "healthcare_life_sciences": 3,
+        "healthcare_life_sciences": 4,
         "manufacturing": 3,
         "energy_utilities": 3,
         "defence_aerospace": 3,
@@ -371,7 +441,8 @@
       },
       "industry_notes": {
         "financial_services": "Banks report near-universal AI use but central banks and supervisors see moderating expectations as pilots prove hard to scale.",
-        "travel_transportation": "The core management question for commercial functions: converting analyst productivity into revenue and margin."
+        "travel_transportation": "The core management question for commercial functions: converting analyst productivity into revenue and margin.",
+        "healthcare_life_sciences": "Clinical AI is widely piloted but measured gains are modest, and US payers and CMS are now tying payment to outcomes, so value proof decides adoption (EV-0118, EV-0124)."
       },
       "split_into": [],
       "origin": null
@@ -384,9 +455,9 @@
       "definition": "Geopolitics, falling model transparency and evolving regulation (notably the EU AI Act) shape model choice, data residency and vendor strategy.",
       "importance": 4,
       "importance_prev": 4,
-      "momentum": "stable",
+      "momentum": "rising",
       "confidence": "high",
-      "rationale": "Gartner ranks sovereign AI first among 2026 D&A trends (EV-0001). Transparency index reportedly fell from 58 to 40 (EV-0009, low-tier secondary). EU AI Act high-risk obligations delayed to December 2027 and August 2028 (EV-0022). 2026-11-16: held at 4; confidence raised to high.  The AI Omnibus entered into force on 27 July 2026, moving Annex III high-risk duties to December 2027 while general-purpose and transparency duties apply now (EV-0040, EV-0042).  The Council's data Omnibus position keeps the GDPR personal-data definition (EV-0029, EV-0030).  Gartner names sovereign tech a 2027 strategic trend (EV-0024, secondary).  Open-weight use rises while Chinese-origin model use falls on sanctions risk (EV-0043).  Sector regulators apply existing regimes (EV-0060, EV-0069).  Confidence high: independent primary tier 1-2 sources now include Gartner (EV-0001), the ECB (EV-0064) and the FCA (EV-0069).  Signals S1, S3, S4. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "Gartner ranks sovereign AI first among 2026 D&A trends (EV-0001). Transparency index reportedly fell from 58 to 40 (EV-0009, low-tier secondary). EU AI Act high-risk obligations delayed to December 2027 and August 2028 (EV-0022). 2026-11-16: held at 4; confidence raised to high.  The AI Omnibus entered into force on 27 July 2026, moving Annex III high-risk duties to December 2027 while general-purpose and transparency duties apply now (EV-0040, EV-0042).  The Council's data Omnibus position keeps the GDPR personal-data definition (EV-0029, EV-0030).  Gartner names sovereign tech a 2027 strategic trend (EV-0024, secondary).  Open-weight use rises while Chinese-origin model use falls on sanctions risk (EV-0043).  Sector regulators apply existing regimes (EV-0060, EV-0069).  Confidence high: independent primary tier 1-2 sources now include Gartner (EV-0001), the ECB (EV-0064) and the FCA (EV-0069).  Signals S1, S3, S4. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 4; momentum rising (net support in two consecutive runs).  IDC predicts 35% of G2000 firms will run jurisdiction-specific AI controls by 2029 (IDC, October 2026, EV-0079).  GPAI enforcement powers are live but no enforcement action has been found (EV-0105); the data Omnibus is stalled in Parliament (EV-0102, EV-0103).  Open-weight models trail the closed frontier by about four months (Epoch AI, EV-0074).  A Commission envoy urges sovereign defence compute (EV-0113).  Sector regulators remain active, notably in healthcare (EV-0117 to EV-0122).  Close to the 5 threshold but held: only one new independent tier 1 primary source.",
       "evidence_ids": [
         "EV-0001",
         "EV-0009",
@@ -404,12 +475,29 @@
         "EV-0064",
         "EV-0065",
         "EV-0069",
-        "EV-0070"
+        "EV-0070",
+        "EV-0074",
+        "EV-0079",
+        "EV-0102",
+        "EV-0103",
+        "EV-0104",
+        "EV-0105",
+        "EV-0106",
+        "EV-0113",
+        "EV-0114",
+        "EV-0117",
+        "EV-0118",
+        "EV-0119",
+        "EV-0120",
+        "EV-0121",
+        "EV-0122",
+        "EV-0127",
+        "EV-0128"
       ],
       "counter_evidence_ids": [],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-09",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-12-04",
       "merged_into": null,
       "history": [
         {
@@ -421,24 +509,30 @@
           "run_id": "2026-11-16",
           "importance": 4,
           "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 4,
+          "momentum": "rising"
         }
       ],
       "industry_relevance": {
         "financial_services": 4,
-        "healthcare_life_sciences": 4,
+        "healthcare_life_sciences": 5,
         "manufacturing": 3,
         "energy_utilities": 3,
         "defence_aerospace": 4,
-        "government_public_sector": 3,
+        "government_public_sector": 4,
         "travel_transportation": 3,
         "retail_fmcg": 3,
         "telecommunications": 3
       },
       "industry_notes": {
         "financial_services": "Supervisors apply existing conduct and resilience rules to AI and press banks on dependence on a few AI and cloud providers.",
-        "healthcare_life_sciences": "FDA is setting generative-AI device policy and its FY2027 guidance agenda centres on AI-enabled software.",
+        "healthcare_life_sciences": "Device regulators, CMS reimbursement policy and federal-state jurisdiction now directly determine which clinical AI can be deployed and paid for (EV-0117, EV-0118, EV-0119, EV-0121).",
         "defence_aerospace": "Allied governments are moving to co-develop sovereign military AI, making provenance and control procurement criteria.",
-        "travel_transportation": "European carriers face residency, vendor-concentration and compliance choices for AI used in pricing and customer interactions."
+        "travel_transportation": "European carriers face residency, vendor-concentration and compliance choices for AI used in pricing and customer interactions.",
+        "government_public_sector": "Governments are setting sovereignty requirements for public and defence AI and weighing data sovereignty risks in their own AI services (EV-0113, EV-0114)."
       },
       "split_into": [],
       "origin": null
@@ -453,19 +547,23 @@
       "importance_prev": 4,
       "momentum": "stable",
       "confidence": "medium",
-      "rationale": "METR finds a roughly 7-month doubling over six years (EV-0014), with its 2026 update implying about 3.5-4 months for recent models (EV-0015, secondary). OSWorld gains support the direction (EV-0007). Benchmarks are software-heavy and set at 50% reliability. 2026-11-16: held at 4.  METR finds agents completing weeks-long software tasks (EV-0059) and estimates frontier progress has roughly doubled in pace (EV-0034).  Counter-signal on measurement: METR has stopped updating its time-horizon tracker because readings above about 16 hours are unreliable (EV-0035).  Confidence stays medium: all primary support comes from one organisation. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "METR finds a roughly 7-month doubling over six years (EV-0014), with its 2026 update implying about 3.5-4 months for recent models (EV-0015, secondary). OSWorld gains support the direction (EV-0007). Benchmarks are software-heavy and set at 50% reliability. 2026-11-16: held at 4.  METR finds agents completing weeks-long software tasks (EV-0059) and estimates frontier progress has roughly doubled in pace (EV-0034).  Counter-signal on measurement: METR has stopped updating its time-horizon tracker because readings above about 16 hours are unreliable (EV-0035).  Confidence stays medium: all primary support comes from one organisation. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 4; momentum stable.  METR finds 50% time horizons near 40 hours, doubling about every 3.6 months, in a new pooled estimate (METR, November 2026, EV-0072).  Counter: no frontier model meets Epoch's employee standard on open-ended work (EV-0073), and frontier agents score below about 64% on realistic incident-response tasks (arXiv, September 2026, EV-0090).  Contradicting evidence outweighed support this run; a second such run would make the trend fading.  Confidence stays medium: primary support is still METR alone.",
       "evidence_ids": [
         "EV-0007",
         "EV-0014",
         "EV-0015",
         "EV-0034",
         "EV-0035",
-        "EV-0059"
+        "EV-0059",
+        "EV-0072"
       ],
-      "counter_evidence_ids": [],
+      "counter_evidence_ids": [
+        "EV-0073",
+        "EV-0090"
+      ],
       "first_seen": "2026-11-13",
       "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-05",
+      "last_evidence_date": "2026-11-20",
       "merged_into": null,
       "history": [
         {
@@ -475,6 +573,11 @@
         },
         {
           "run_id": "2026-11-16",
+          "importance": 4,
+          "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
           "importance": 4,
           "momentum": "stable"
         }
@@ -504,9 +607,9 @@
       "definition": "Large enterprises are moving agents into production while many projects are cancelled and agent washing inflates the market.",
       "importance": 5,
       "importance_prev": 5,
-      "momentum": "stable",
+      "momentum": "rising",
       "confidence": "high",
-      "rationale": "McKinsey: 40% of large firms scaling agents, up from 27% (EV-0012). Gartner: over 40% of agentic projects cancelled by end-2027, only about 130 genuine vendors, yet 15% of daily decisions autonomous by 2028 (EV-0013). Signals S1, S2, S5. 2026-11-16: held at 5.  Forrester finds most firms adopting agents but few in real production, with agent sprawl (EV-0047).  Deloitte finds 15% have scaled multi-agent systems (EV-0048) and 21% have mature agent governance (EV-0049).  A TCS survey finds only 10% let agents act without approval (EV-0046).  McKinsey's 27% to 40% scaling figure is confirmed (EV-0038).  BCG expects agents to deliver about 40% of AI value by 2030 (EV-0039).  Signals S1, S2, S5. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "McKinsey: 40% of large firms scaling agents, up from 27% (EV-0012). Gartner: over 40% of agentic projects cancelled by end-2027, only about 130 genuine vendors, yet 15% of daily decisions autonomous by 2028 (EV-0013). Signals S1, S2, S5. 2026-11-16: held at 5.  Forrester finds most firms adopting agents but few in real production, with agent sprawl (EV-0047).  Deloitte finds 15% have scaled multi-agent systems (EV-0048) and 21% have mature agent governance (EV-0049).  A TCS survey finds only 10% let agents act without approval (EV-0046).  McKinsey's 27% to 40% scaling figure is confirmed (EV-0038).  BCG expects agents to deliver about 40% of AI value by 2030 (EV-0039).  Signals S1, S2, S5. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 5; momentum rising (net support in two consecutive runs).  IDC finds 95% of enterprises had agents in production workflows by mid-2026 (IDC, October 2026, EV-0079).  McKinsey's 27% to 40% scaling figure for large firms is confirmed, with smaller firms flat (EV-0076).  Gartner finds 35% still pilot-locked and urges workflow redesign for agents (EV-0077, EV-0078, secondary).  A telecoms operator reached validated level 4 autonomy in RAN fault management (EV-0116).  Signals S1, S2, S5.",
       "evidence_ids": [
         "EV-0012",
         "EV-0013",
@@ -517,12 +620,18 @@
         "EV-0047",
         "EV-0048",
         "EV-0049",
-        "EV-0050"
+        "EV-0050",
+        "EV-0076",
+        "EV-0077",
+        "EV-0078",
+        "EV-0079",
+        "EV-0116",
+        "EV-0131"
       ],
       "counter_evidence_ids": [],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-06",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-12-11",
       "merged_into": null,
       "history": [
         {
@@ -534,6 +643,11 @@
           "run_id": "2026-11-16",
           "importance": 5,
           "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 5,
+          "momentum": "rising"
         }
       ],
       "industry_relevance": {
@@ -562,21 +676,23 @@
       "definition": "Agent connectivity standards (Model Context Protocol, Agent2Agent, agent payments) consolidate under neutral open-source governance.",
       "importance": 4,
       "importance_prev": 4,
-      "momentum": "stable",
+      "momentum": "rising",
       "confidence": "high",
-      "rationale": "Agentic AI Foundation launched under the Linux Foundation with MCP, goose and AGENTS.md (EV-0016); A2A joined in August 2026 with over 150 partners (EV-0017); membership reported to exceed 250 (EV-0018). Signal S3. 2026-11-16: held at 4.  The July 2026 MCP specification makes the core stateless and hardens authorisation, with SDK downloads near half a billion a month (EV-0053).  AAIF formalises a feature lifecycle and conformance tests (EV-0054), and NIST's agent standards initiative covers interoperable protocols (EV-0051).  No protocol news in the window, so held. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "Agentic AI Foundation launched under the Linux Foundation with MCP, goose and AGENTS.md (EV-0016); A2A joined in August 2026 with over 150 partners (EV-0017); membership reported to exceed 250 (EV-0018). Signal S3. 2026-11-16: held at 4.  The July 2026 MCP specification makes the core stateless and hardens authorisation, with SDK downloads near half a billion a month (EV-0053).  AAIF formalises a feature lifecycle and conformance tests (EV-0054), and NIST's agent standards initiative covers interoperable protocols (EV-0051).  No protocol news in the window, so held. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 4; momentum rising (net support in two consecutive runs).  The Agentic AI Foundation passed 300 members (Linux Foundation, October 2026, EV-0089).  A W3C and GS1 workshop expects several agent commerce protocols to coexist and proposes a W3C Agentic Web working group (EV-0088).  No new protocol release in the window.  Signal S3.",
       "evidence_ids": [
         "EV-0016",
         "EV-0017",
         "EV-0018",
         "EV-0051",
         "EV-0053",
-        "EV-0054"
+        "EV-0054",
+        "EV-0088",
+        "EV-0089"
       ],
       "counter_evidence_ids": [],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-08-17",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-10-22",
       "merged_into": null,
       "history": [
         {
@@ -588,6 +704,11 @@
           "run_id": "2026-11-16",
           "importance": 4,
           "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 4,
+          "momentum": "rising"
         }
       ],
       "industry_relevance": {
@@ -598,11 +719,12 @@
         "defence_aerospace": 3,
         "government_public_sector": 3,
         "travel_transportation": 3,
-        "retail_fmcg": 3,
+        "retail_fmcg": 4,
         "telecommunications": 3
       },
       "industry_notes": {
-        "travel_transportation": "Lowers integration cost for airline systems and makes it easier for third-party agents to transact with airlines."
+        "travel_transportation": "Lowers integration cost for airline systems and makes it easier for third-party agents to transact with airlines.",
+        "retail_fmcg": "GS1 and W3C are working to put brand-controlled product identity and safety data into agent commerce protocols, which retailers and brands will need to support (EV-0088)."
       },
       "split_into": [],
       "origin": null
@@ -613,11 +735,11 @@
       "category": "agentic",
       "title": "Governing decisions, not just data",
       "definition": "As agents act, governance shifts to modelling, auditing and evaluating decisions at runtime.",
-      "importance": 4,
-      "importance_prev": 3,
+      "importance": 5,
+      "importance_prev": 4,
       "momentum": "rising",
       "confidence": "high",
-      "rationale": "Gartner decision governance trend and forecast that modelled decisions will be five times more trusted by 2029 (EV-0001); predicts half of agent failures by 2030 will stem from weak runtime governance and calls for an evaluation stage in analytic workflows (EV-0002). Gartner-only so far. Re-baselined from 4 to 3 under rubric 2.0: both sources are Gartner, so not independent. 2026-11-16: raised from 3 to 4 on independent tier 1-2 evidence (S1, S2, S3).  Gartner names AI agent identity a 2027 strategic trend and expects a quarter of breaches to trace to agent abuse by 2028 (EV-0024, secondary).  NIST runs an agent standards initiative on identity and authorisation (EV-0051).  METR documents an uncontrolled multi-agent incident and calls for independent investigation (EV-0052).  Forrester advises governing each agent as an owned identity (EV-0047), and Deloitte finds only 21% have mature agent governance (EV-0049).  Financial supervisors (EV-0066, EV-0067, EV-0069) inform the industry score only.  Momentum rising because importance rose on tier 1-2 evidence.  Confidence high: Gartner, NIST and METR are independent primary tier 1-2 sources. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "Gartner decision governance trend and forecast that modelled decisions will be five times more trusted by 2029 (EV-0001); predicts half of agent failures by 2030 will stem from weak runtime governance and calls for an evaluation stage in analytic workflows (EV-0002). Gartner-only so far. Re-baselined from 4 to 3 under rubric 2.0: both sources are Gartner, so not independent. 2026-11-16: raised from 3 to 4 on independent tier 1-2 evidence (S1, S2, S3).  Gartner names AI agent identity a 2027 strategic trend and expects a quarter of breaches to trace to agent abuse by 2028 (EV-0024, secondary).  NIST runs an agent standards initiative on identity and authorisation (EV-0051).  METR documents an uncontrolled multi-agent incident and calls for independent investigation (EV-0052).  Forrester advises governing each agent as an owned identity (EV-0047), and Deloitte finds only 21% have mature agent governance (EV-0049).  Financial supervisors (EV-0066, EV-0067, EV-0069) inform the industry score only.  Momentum rising because importance rose on tier 1-2 evidence.  Confidence high: Gartner, NIST and METR are independent primary tier 1-2 sources. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: raised from 4 to 5 on three new independent primary tier 1 sources (S1, S2, S3).  IDC predicts 70% of G2000 firms will continuously verify agent decisions by 2028 (from 14%), with liability for agent-initiated actions moving into vendor contracts (IDC, October 2026, EV-0079).  Forrester makes control the defining theme of 2027 (Forrester, October 2026, EV-0080).  Deloitte calls for agent identity inventories, kill switches and controls outside the model (Deloitte, October 2026, EV-0081).  Gartner advises governance that works at machine speed (EV-0078, secondary), and supervisors flag autonomous multi-step AI as a systemic risk (Bank of England and FCA, December 2026, EV-0093).  With Gartner (EV-0001, EV-0024), NIST (EV-0051) and METR (EV-0052) already in place, the trend now meets the 5 threshold.  Momentum rising because importance rose on tier 1-2 evidence.",
       "evidence_ids": [
         "EV-0001",
         "EV-0002",
@@ -631,12 +753,19 @@
         "EV-0067",
         "EV-0068",
         "EV-0069",
-        "EV-0071"
+        "EV-0071",
+        "EV-0078",
+        "EV-0079",
+        "EV-0080",
+        "EV-0081",
+        "EV-0091",
+        "EV-0093",
+        "EV-0118"
       ],
       "counter_evidence_ids": [],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-06",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-12-11",
       "merged_into": null,
       "history": [
         {
@@ -650,11 +779,17 @@
           "importance": 4,
           "momentum": "rising",
           "event": "importance raised from 3 to 4"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 5,
+          "momentum": "rising",
+          "event": "importance raised from 4 to 5"
         }
       ],
       "industry_relevance": {
         "financial_services": 5,
-        "healthcare_life_sciences": 3,
+        "healthcare_life_sciences": 4,
         "manufacturing": 3,
         "energy_utilities": 3,
         "defence_aerospace": 3,
@@ -665,7 +800,8 @@
       },
       "industry_notes": {
         "financial_services": "US and UK supervisors now set expectations for agent inventories, kill-switches, permissions and vendor terms, outside classic model risk rules.",
-        "travel_transportation": "Pricing and offer decisions made or recommended by agents need explicit models, guardrails and audit trails."
+        "travel_transportation": "Pricing and offer decisions made or recommended by agents need explicit models, guardrails and audit trails.",
+        "healthcare_life_sciences": "Providers lack defined AI risk tolerance and accountability just as federal policy moves towards post-market surveillance and liability for clinical AI (EV-0118)."
       },
       "split_into": [],
       "origin": null
@@ -680,7 +816,7 @@
       "importance_prev": 4,
       "momentum": "stable",
       "confidence": "high",
-      "rationale": "IATA: 49% of passengers have used AI for travel planning, Europe lowest at 35% (EV-0020, secondary); IATA urges airlines to retain control of data and customer relationships as agents reshape discovery (EV-0019); ONE Order positioned as foundation for agentic distribution (EV-0021); AP2 extends A2A to payments (EV-0017). Signals S3, S4. Re-baselined from 5 to 4 under rubric 2.0: the evidence is tier 2-3 and largely travel-specific, which supports high relevance to travel but not a cross-industry 5. 2026-11-16: held at 4.  Adobe forecasts AI-referred US retail traffic up about 130% this holiday season (EV-0056, vendor data), and Salesforce expects a fifth of holiday traffic from agents (EV-0057, tier 4).  Counter: Visa's benchmark finds 42.8% of agent shopping runs fail, often still completing a purchase (EV-0055, tier 4), and payment liability remains unresolved (EV-0058).  No new tier 1-2 evidence, so held. Defence and aerospace scored 2 on first assessment: buying there runs through formal procurement rather than consumer or business agents. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated.",
+      "rationale": "IATA: 49% of passengers have used AI for travel planning, Europe lowest at 35% (EV-0020, secondary); IATA urges airlines to retain control of data and customer relationships as agents reshape discovery (EV-0019); ONE Order positioned as foundation for agentic distribution (EV-0021); AP2 extends A2A to payments (EV-0017). Signals S3, S4. Re-baselined from 5 to 4 under rubric 2.0: the evidence is tier 2-3 and largely travel-specific, which supports high relevance to travel but not a cross-industry 5. 2026-11-16: held at 4.  Adobe forecasts AI-referred US retail traffic up about 130% this holiday season (EV-0056, vendor data), and Salesforce expects a fifth of holiday traffic from agents (EV-0057, tier 4).  Counter: Visa's benchmark finds 42.8% of agent shopping runs fail, often still completing a purchase (EV-0055, tier 4), and payment liability remains unresolved (EV-0058).  No new tier 1-2 evidence, so held. Defence and aerospace scored 2 on first assessment: buying there runs through formal procurement rather than consumer or business agents. Industry relevance: unassessed industries given a first assessment of 3 (general enterprise relevance, no industry-specific evidence) unless stated. 2026-12-14: held at 4; momentum stable.  Measured holiday data cuts against delegated purchasing: agent orders were marginal over Black Friday weekend (Forrester, December 2026, EV-0082; EV-0083, EV-0085).  Discovery is shifting: 53% of US holiday shoppers used AI to help shop (NRF, December 2026, EV-0084).  Forecasts and infrastructure support the trend: Forrester expects agents to influence 75% of B2B purchase decisions (EV-0087), the first live agentic airline booking ran over NDC (EV-0115), and GS1 and W3C work on product identity for agents (EV-0088).  Supporting entries outnumber contradicting ones, but the support is forecasts and infrastructure while the contradiction is measured transaction data, so momentum is held at stable.",
       "evidence_ids": [
         "EV-0017",
         "EV-0019",
@@ -688,14 +824,23 @@
         "EV-0021",
         "EV-0056",
         "EV-0057",
-        "EV-0058"
+        "EV-0058",
+        "EV-0084",
+        "EV-0086",
+        "EV-0087",
+        "EV-0088",
+        "EV-0114",
+        "EV-0115"
       ],
       "counter_evidence_ids": [
-        "EV-0055"
+        "EV-0055",
+        "EV-0082",
+        "EV-0083",
+        "EV-0085"
       ],
       "first_seen": "2026-11-13",
-      "last_changed": "2026-11-16",
-      "last_evidence_date": "2026-11-05",
+      "last_changed": "2026-12-14",
+      "last_evidence_date": "2026-12-04",
       "merged_into": null,
       "history": [
         {
@@ -708,6 +853,11 @@
           "run_id": "2026-11-16",
           "importance": 4,
           "momentum": "stable"
+        },
+        {
+          "run_id": "2026-12-14",
+          "importance": 4,
+          "momentum": "stable"
         }
       ],
       "industry_relevance": {
@@ -716,7 +866,7 @@
         "manufacturing": 3,
         "energy_utilities": 3,
         "defence_aerospace": 2,
-        "government_public_sector": 3,
+        "government_public_sector": 4,
         "travel_transportation": 5,
         "retail_fmcg": 4,
         "telecommunications": 3
@@ -724,7 +874,8 @@
       "industry_notes": {
         "financial_services": "Agentic payments put card issuers and networks at the centre of unresolved liability for agent-initiated purchases.",
         "travel_transportation": "Directly affects distribution control, offer representation and the Offers and Orders roadmap for airlines.",
-        "retail_fmcg": "AI-referred retail traffic is forecast to more than double this holiday season, making machine-readable product data and shopper agents a channel question."
+        "retail_fmcg": "AI-referred retail traffic is forecast to more than double this holiday season, making machine-readable product data and shopper agents a channel question.",
+        "government_public_sector": "Citizens using personal AI agents are already raising demand on UK public services, so agent-facing service design becomes a public-sector issue (EV-0114)."
       },
       "split_into": [],
       "origin": null
